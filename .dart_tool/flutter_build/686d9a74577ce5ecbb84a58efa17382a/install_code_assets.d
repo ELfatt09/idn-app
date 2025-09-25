@@ -1,0 +1,1 @@
+ C:\\Projects\\flutter\\idn-app\\.dart_tool\\flutter_build\\686d9a74577ce5ecbb84a58efa17382a\\native_assets.json: 
